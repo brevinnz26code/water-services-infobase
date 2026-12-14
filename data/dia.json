@@ -1,0 +1,3104 @@
+{
+   "IBUs__Ashburton District Council__DIA Assessment Report - Ashburton District Council.pdf.txt" : {
+      "assets_pc" : [
+         26206,
+         36138,
+         32319
+      ],
+      "capex_dw" : [
+         4873,
+         28500,
+         40011,
+         73384
+      ],
+      "capex_sw" : [
+         8,
+         25033,
+         134,
+         25175
+      ],
+      "capex_total" : [
+         24425,
+         74154,
+         83564,
+         182143
+      ],
+      "capex_ww" : [
+         19544,
+         20621,
+         43419,
+         83584
+      ],
+      "charge_pct_income" : [
+         1.6,
+         2.7,
+         2.16
+      ],
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 838,
+      "dc_per_conn" : [
+         null,
+         null,
+         20491
+      ],
+      "debt_pc" : [
+         5844,
+         10359,
+         9023
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 12414,
+      "ffo_debt" : [
+         9.3,
+         13.6,
+         8.8
+      ],
+      "file" : "IBUs__Ashburton District Council__DIA Assessment Report - Ashburton District Council.pdf.txt",
+      "financing_comment" : "Council has sufficient debt capacity for the Plan within existing whole of council borrowing limits. The overall recommendation from the assessment phase is to accept the plan from Ashburton District Council.",
+      "general_comment" : "The Plan demonstrates",
+      "high_growth" : "No",
+      "investment_comment" : "Planned investment is appropriate.",
+      "los_pct" : 68,
+      "netdebt_rev" : [
+         413,
+         364,
+         467
+      ],
+      "network_age" : [
+         37,
+         32,
+         32
+      ],
+      "opex_pc" : [
+         437,
+         619,
+         547
+      ],
+      "pop_growth_pct" : 4.6,
+      "population" : 36800,
+      "price_increase" : [
+         1.3,
+         4,
+         7.62
+      ],
+      "recommendation" : "Page 4 of 31 ",
+      "revenue_comment" : "Sufficient revenue is shown to meet the needs of the Plan. ADC sets revenue for surpluses and these surpluses range from $962k 2024/25 to a surplus of $7.965m 2033/34.",
+      "summary_title" : "Ashburton District Council IBU",
+      "sw_conn" : 9806,
+      "water_loss_pct" : 59,
+      "ww_conn" : 10888
+   },
+   "IBUs__Auckland Council (Stormwater)__DIA Assessment Report - Auckland Council.pdf.txt" : {
+      "assets_pc" : [
+         13328,
+         16391,
+         15131
+      ],
+      "capex_dw" : [
+         null,
+         null,
+         null,
+         null
+      ],
+      "capex_sw" : [
+         554722,
+         912453,
+         493422,
+         1960597
+      ],
+      "capex_total" : [
+         554722,
+         912453,
+         493422,
+         1960597
+      ],
+      "capex_ww" : [
+         null,
+         null,
+         null,
+         null
+      ],
+      "charge_y1" : 422,
+      "charge_y10" : 572,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : null,
+      "dc_per_conn" : [
+         null,
+         null,
+         4795
+      ],
+      "debt_pc" : [
+         2016,
+         2472,
+         2267
+      ],
+      "ffo_debt" : [
+         9.6,
+         11.6,
+         10.9
+      ],
+      "file" : "IBUs__Auckland Council (Stormwater)__DIA Assessment Report - Auckland Council.pdf.txt",
+      "financing_comment" : "The Plan confirms sufficient funding and financing can be secured to deliver stormwater services from 2027/28. Projected stormwater borrowings are $449m over the 10 years and stay within the whole of Council borrowing limits and the stormwater borrowing limit of 500% net debt to revenue. Headroom starts at $30m and increases steadily to $207m in year 10 to cover any unforeseen costs.",
+      "high_growth" : "Yes",
+      "investment_comment" : "The Plan demonstrates that the proposed investment is sufficient to meet the requirements of LOS and growth. Planned renewals are less than depreciation for the next 10 years, and the average asset sustainability ratio is negative 58%. The Plan is consistent with the Council’s AMPs, LTP and Annual Plan, and the assets’ average life remaining is increasing due to expenditure on renewals and LOS projects.",
+      "los_pct" : 100,
+      "netdebt_rev" : [
+         487,
+         441,
+         459
+      ],
+      "network_age" : [
+         null,
+         null,
+         38
+      ],
+      "opex_pc" : [
+         187,
+         236,
+         212
+      ],
+      "pop_growth_pct" : 17.1,
+      "population" : 1.8,
+      "price_increase" : [
+         3.4,
+         1.6,
+         3.44
+      ],
+      "revenue_comment" : "The average projected stormwater charges rise from $422 to $572 over the 10 years; a 35.5% increase. Projected stormwater services revenues cover the projected costs of delivering water services. Projected cash surpluses and projected operating surpluses are positive in all 10 years of the Plan, and trend down in the later years.",
+      "summary_title" : "Auckland Council - Stormwater only",
+      "sw_conn" : 556800,
+      "ww_conn" : null
+   },
+   "IBUs__Christchurch City Council__DIA Assessment Report - Christchurch City Council.pdf.txt" : {
+      "assets_pc" : [
+         45310,
+         70065,
+         57955
+      ],
+      "capex_dw" : [
+         120414,
+         132992,
+         674091,
+         927497
+      ],
+      "capex_sw" : [
+         134888,
+         541936,
+         205987,
+         882811
+      ],
+      "capex_total" : [
+         311178,
+         908564,
+         1618147,
+         2837889
+      ],
+      "capex_ww" : [
+         55876,
+         233636,
+         738069,
+         1027581
+      ],
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 239,
+      "dc_per_conn" : [
+         9533,
+         16142,
+         13877
+      ],
+      "debt_pc" : [
+         5304,
+         5749,
+         6184
+      ],
+      "dw_compliance" : "Yes",
+      "ffo_debt" : [
+         null,
+         null,
+         null
+      ],
+      "file" : "IBUs__Christchurch City Council__DIA Assessment Report - Christchurch City Council.pdf.txt",
+      "financing_comment" : "team is satisfied that this engagement with the Authority is sufficient as a plan to meet the requirements. The renewals profile is not typical",
+      "general_comment" : "The Department’s assessment identified no issues regarding the financial position of CCC. The Plan is assessed as meeting the legislative requirements set out in section 13 of the Preliminary Arrangements Act.",
+      "high_growth" : "Yes",
+      "investment_comment" : "for drinking water, and the Water Services Authority has confirmed they are working with the Council to address this. Under section 13 of the Preliminary Arrangements Act councils are required to have a plan in place to address non-compliances, and the Department’s assessment",
+      "netdebt_rev" : [
+         270,
+         203,
+         251
+      ],
+      "network_age" : [
+         50,
+         25,
+         45
+      ],
+      "opex_pc" : [
+         698,
+         879,
+         806
+      ],
+      "pop_growth_pct" : 5,
+      "population" : 412000,
+      "price_increase" : [
+         12.7,
+         0.8,
+         5.11
+      ],
+      "revenue_comment" : "Water Services Delivery Plan pages 83-88 Financial measures:",
+      "summary_title" : "Christchurch CityCouncil-IBU",
+      "sw_conn" : 172832,
+      "water_loss_pct" : 29,
+      "ww_conn" : 175089
+   },
+   "IBUs__Dunedin City Council__DIA Assessment Report - Dunedin City Council.pdf.txt" : {
+      "assets_pc" : [
+         36615,
+         50006,
+         43490
+      ],
+      "borrowings_text" : "624m",
+      "capex_dw" : [
+         51942,
+         140418,
+         209888,
+         402248
+      ],
+      "capex_sw" : [
+         19486,
+         56451,
+         55864,
+         131801
+      ],
+      "capex_total" : [
+         134623,
+         449646,
+         511720,
+         1095989
+      ],
+      "capex_ww" : [
+         63195,
+         252777,
+         245968,
+         561940
+      ],
+      "charge_pct_income" : [
+         1.3,
+         2.2,
+         1.82
+      ],
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 269,
+      "dc_per_conn" : [
+         null,
+         null,
+         6084
+      ],
+      "debt_pc" : [
+         5403,
+         11932,
+         8417
+      ],
+      "dw_compliance" : "Yes",
+      "ffo_debt" : [
+         11.8,
+         14.6,
+         15.8
+      ],
+      "file" : "IBUs__Dunedin City Council__DIA Assessment Report - Dunedin City Council.pdf.txt",
+      "general_comment" : "DCC proposes an enhanced IBU to deliver its water services. The Plan demonstrates financially sustainability, with sufficient revenue to cover the costs, and sufficient investment to meet relevant regulatory standards.",
+      "investment_comment" : "the 10 years. Charges for all three waters are 1.3% of median household income in 2024/25 and 2.2% in 2033/34. Revenue collected from",
+      "los_pct" : 21,
+      "netdebt_rev" : [
+         282,
+         315,
+         282
+      ],
+      "network_age" : [
+         49,
+         59,
+         58
+      ],
+      "opex_pc" : [
+         912,
+         1359,
+         1139
+      ],
+      "pop_growth_pct" : 7.7,
+      "population" : 135700,
+      "price_increase" : [
+         10.5,
+         4.5,
+         8.52
+      ],
+      "revenue_comment" : "The average charges for water services are $1,366 in 2024/25 and are projected to increase to $2,782 in 2033/34, an increase of 103.7% over",
+      "summary_title" : "Dunedin City Council",
+      "sw_conn" : 50398,
+      "ww_conn" : 48394
+   },
+   "IBUs__Gisborne District Council__DIA Assessment Report - Gisborne District Council.pdf.txt" : {
+      "assets_pc" : [
+         32402,
+         44585,
+         38040
+      ],
+      "capex_dw" : [
+         8736,
+         29261,
+         52874,
+         90871
+      ],
+      "capex_sw" : [
+         13088,
+         12309,
+         15458,
+         40855
+      ],
+      "capex_total" : [
+         46788,
+         56149,
+         110803,
+         213740
+      ],
+      "capex_ww" : [
+         24964,
+         14579,
+         42471,
+         82014
+      ],
+      "charge_pct_income" : [
+         1.1,
+         1.5,
+         1.31
+      ],
+      "charge_y1" : 1410,
+      "charge_y10" : 2307,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 176,
+      "dc_per_conn" : [
+         null,
+         null,
+         9938
+      ],
+      "debt_pc" : [
+         4156,
+         10252,
+         7268
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 17543,
+      "ffo_debt" : [
+         9,
+         10,
+         10.2
+      ],
+      "file" : "IBUs__Gisborne District Council__DIA Assessment Report - Gisborne District Council.pdf.txt",
+      "financing_comment" : "Average projected residential water charges rise from $1,410 in 2024/25 to $2,307 in 2033/34, averaging a 6.4% annual increase. The Plan confirms that projected water services revenues cover the projected costs of delivering water services. The projected operating cash",
+      "general_comment" : "Financial Sustainability The Plan demonstrates",
+      "high_growth" : "No",
+      "investment_comment" : "required to become financially sustainable, and the key risks have been clearly outlined.",
+      "netdebt_rev" : [
+         257,
+         359,
+         312
+      ],
+      "network_age" : [
+         49,
+         50,
+         42
+      ],
+      "opex_pc" : [
+         914,
+         1096,
+         1011
+      ],
+      "pop_growth_pct" : 7.1,
+      "population" : 51135,
+      "price_increase" : [
+         null,
+         3,
+         5
+      ],
+      "revenue_comment" : "The Plan explains how the delivery of water services will be financially sustainable and that revenue is sufficient to cover the long-term investment that meets LOS, regulatory requirements and provides for growth. We note that no further actions beyond those in the Plan are",
+      "summary_title" : "Gisborne",
+      "sw_conn" : 15994,
+      "ww_conn" : 13877
+   },
+   "IBUs__Invercargill City Council__DIA Assessment Report - Invercargill City Council.pdf.txt" : {
+      "assets_pc" : [
+         28922,
+         42831,
+         34649
+      ],
+      "capex_dw" : [
+         null,
+         73449,
+         98115,
+         171564
+      ],
+      "capex_sw" : [
+         null,
+         null,
+         92442,
+         92442
+      ],
+      "capex_total" : [
+         null,
+         220590,
+         293903,
+         514493
+      ],
+      "capex_ww" : [
+         null,
+         147141,
+         103346,
+         250487
+      ],
+      "charge_y1" : 1965,
+      "charge_y10" : 3244,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 210,
+      "dc_per_conn" : [
+         28922,
+         42831,
+         34649
+      ],
+      "debt_pc" : [
+         845,
+         11430,
+         5107
+      ],
+      "dw_compliance" : "Yes",
+      "ffo_debt" : [
+         94.9,
+         10.7,
+         40.8
+      ],
+      "file" : "IBUs__Invercargill City Council__DIA Assessment Report - Invercargill City Council.pdf.txt",
+      "general_comment" : "The Plan demonstrates financially sustainability, with sufficient revenue to cover costs, and sufficient investment to meet relevant regulatory standards.",
+      "high_growth" : "No",
+      "investment_comment" : "Water Services Delivery Plan pages 46 - 49 Financial measures:",
+      "los_pct" : 100,
+      "netdebt_rev" : [
+         58,
+         414,
+         217
+      ],
+      "network_age" : [
+         56,
+         62,
+         59
+      ],
+      "opex_pc" : [
+         621,
+         868,
+         753
+      ],
+      "pop_growth_pct" : 9.4,
+      "population" : 48561,
+      "price_increase" : [
+         null,
+         4.8,
+         8.62
+      ],
+      "recommendation" : "Page 5 of 30 ",
+      "revenue_comment" : "Water Services Delivery Plan pages 42 - 45 Financial measures:",
+      "summary_title" : "Invercargill City Council - IBU",
+      "sw_conn" : 22934,
+      "ww_conn" : 23971
+   },
+   "IBUs__Kawerau District Council__DIA Assessment Report - Kawerau District Council.pdf.txt" : {
+      "assets_pc" : [
+         15201,
+         25215,
+         21081
+      ],
+      "borrowings_text" : "12m",
+      "capex_dw" : [
+         440,
+         1073,
+         14088,
+         15601
+      ],
+      "capex_sw" : [
+         1051,
+         null,
+         null,
+         1051
+      ],
+      "capex_total" : [
+         2229,
+         1073,
+         29022,
+         32324
+      ],
+      "capex_ww" : [
+         738,
+         null,
+         14934,
+         15672
+      ],
+      "charge_pct_income" : [
+         0.9,
+         2.1,
+         1.52
+      ],
+      "charge_y1" : 837,
+      "charge_y10" : 2195,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 440,
+      "council_netdebt_rev" : [
+         10,
+         15,
+         13
+      ],
+      "dc_per_conn" : [
+         0,
+         0,
+         0
+      ],
+      "debt_pc" : [
+         2055,
+         3952,
+         3621
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 2917,
+      "ffo_debt" : [
+         -277.8,
+         16.5,
+         -10.8
+      ],
+      "file" : "IBUs__Kawerau District Council__DIA Assessment Report - Kawerau District Council.pdf.txt",
+      "financing_comment" : "The Plan confirms sufficient funding and financing can be secured to deliver water services. Projected borrowings for water services are $12m over 10 years. The Plan shows that the whole of council borrowings stays within LGFA’s borrowing limit of 280% and an internal limit of 175% of net debt to revenue, and the projected water services borrowings stay within KDC’s limit of 280%. There is also sufficient borrowing headroom for water services throughout the Plan. We note that in 2025/26 the projected water services FFO is over 12% so it could support a standalone water services organisation. This ratio is achieved through KDC’s proposed pricing strategy.",
+      "general_comment" : "The Plan demonstrates",
+      "high_growth" : "No",
+      "investment_comment" : "The Plan demonstrates investment is sufficient to meet the requirements for growth, LOS and compliance. Investment is consistent with AMP and Infrastructure Strategy. Asset life remains stable due to expenditure on renewals, LOS and growth projects.",
+      "los_pct" : 91.7,
+      "netdebt_rev" : [
+         -9,
+         179,
+         157
+      ],
+      "network_age" : [
+         20,
+         51,
+         56
+      ],
+      "opex_pc" : [
+         514,
+         667,
+         584
+      ],
+      "pop_growth_pct" : 2.6,
+      "population" : 7820,
+      "price_increase" : [
+         null,
+         12.7,
+         12.82
+      ],
+      "revenue_comment" : "The average projected residential charges for water services rise from $837 to $2,195 over 10 years, showing a 12.8% increase. Every year has a projected operating cash surplus for water services and there are projected operating surpluses in 2029/30 and 2030/31. Deficits are projected in the other eight years of the Plan due to funding depreciation.",
+      "summary_title" : "KawerauDistrictCouncil -IBU",
+      "sw_conn" : null,
+      "water_loss_pct" : 30,
+      "ww_conn" : 2922
+   },
+   "IBUs__KÄpiti Coast District Council__DIA Assessment Report - KÄpiti Coast District Council.pdf.txt" : {
+      "assets_pc" : [
+         22604,
+         31539,
+         27122
+      ],
+      "capex_dw" : [
+         15076,
+         91719,
+         55980,
+         162775
+      ],
+      "capex_sw" : [
+         4785,
+         71481,
+         19660,
+         95926
+      ],
+      "capex_total" : [
+         39506,
+         206181,
+         116480,
+         362167
+      ],
+      "capex_ww" : [
+         19645,
+         42981,
+         40840,
+         103466
+      ],
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 268,
+      "dc_per_conn" : [
+         1423,
+         8195,
+         5446
+      ],
+      "debt_pc" : [
+         7624,
+         9833,
+         8912
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 24449,
+      "ffo_debt" : [
+         2.6,
+         11.1,
+         9.6
+      ],
+      "file" : "IBUs__KÄpiti Coast District Council__DIA Assessment Report - KÄpiti Coast District Council.pdf.txt",
+      "financing_comment" : "Water Services Delivery Plan page 50 Page 26 of 27 IN CONFIDENCE Sensitivity: General Assessment Report: Water Service Delivery Plan – Additional information Additional Summary of content in Plan Assessment Review Comment Focus for Panel information Additional N/A N/A N/A disclosures to support Plan Significant capital Significant projects include projects with a total capital cost The information is clearly documented and laid out to support N/A projects exceeding $2m, or projects addressing consent, compliance or the",
+      "general_comment" : "Financial sustainability The Plan demonstrates",
+      "high_growth" : "No",
+      "investment_comment" : "investment that meets LOS, regulatory requirements and provides for growth. No further actions beyond those in the Plan are required to become financially sustainable. Key risks to achieving financially sustainable delivery of water services are outlined in the Plan.",
+      "los_pct" : 95,
+      "netdebt_rev" : [
+         624,
+         412,
+         444
+      ],
+      "network_age" : [
+         36,
+         36,
+         40
+      ],
+      "opex_pc" : [
+         658,
+         730,
+         680
+      ],
+      "pop_growth_pct" : 11.4,
+      "population" : 59550,
+      "price_increase" : [
+         28.6,
+         2.9,
+         9.58
+      ],
+      "revenue_comment" : "The Plan explains how the delivery of water services will be financially sustainable and that revenue is sufficient to cover the long-term",
+      "sw_conn" : 23167,
+      "ww_conn" : 21056
+   },
+   "IBUs__ManawatÅ« District Council__DIA Assessment Report - ManawatÅ« District Council.pdf.txt" : {
+      "assets_pc" : [
+         9443,
+         11485,
+         10759
+      ],
+      "borrowings_text" : "68.6m",
+      "capex_dw" : [
+         3416,
+         23484,
+         39447,
+         66347
+      ],
+      "capex_sw" : [
+         14293,
+         43080,
+         1620,
+         58993
+      ],
+      "capex_total" : [
+         21394,
+         92036,
+         97733,
+         211163
+      ],
+      "capex_ww" : [
+         3685,
+         25472,
+         56666,
+         85823
+      ],
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 153,
+      "dc_per_conn" : [
+         null,
+         null,
+         6587
+      ],
+      "debt_pc" : [
+         803,
+         2171,
+         1823
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 12979,
+      "ffo_debt" : [
+         11.2,
+         8.2,
+         8.6
+      ],
+      "file" : "IBUs__ManawatÅ« District Council__DIA Assessment Report - ManawatÅ« District Council.pdf.txt",
+      "financing_comment" : "The Plan confirms sufficient funding and financing can be secured to deliver water services with projected borrowings of $152.3m over the 10 years. MDC’s whole of council borrowings is within their debt to revenue limit and there is no specified borrowing limit for water services. There is headroom for water services every year as borrowing is assessed at a limit of 280%. We note that the FFO is at a level to support a WSCCO with at least 50,000 water connections.",
+      "general_comment" : "services will be supplied to the Manawatū district.",
+      "high_growth" : "No",
+      "investment_comment" : "The Plan demonstrates investment is sufficient to meet growth, LOS and compliance requirements and is consistent with AMPs and Infrastructure Strategy. Renewals are limited when the Wastewater Centralisation and Feilding Water Resilience projects are excluded. The renewals backlog is proposed to be addressed over a 30-year period which could result in LOS not being met over time. The remaining asset life remains reasonably stable due to investment in new assets and limited investment in renewals.",
+      "netdebt_rev" : [
+         382,
+         456,
+         447
+      ],
+      "network_age" : [
+         30,
+         34,
+         51
+      ],
+      "opex_pc" : [
+         325,
+         418,
+         390
+      ],
+      "pop_growth_pct" : 12.6,
+      "population" : 21886,
+      "price_increase" : [
+         null,
+         2,
+         5.22
+      ],
+      "revenue_comment" : "The average projected charges for three waters rise from $1,536 (1.2% of median household income) to $2,457 in 2033/34 (1.6% of median household income). The Plan demonstrates projected revenue sufficiency for water services. There are positive cash surpluses throughout the Plan and operating surpluses are recorded for nine of the 10 years of the Plan as capital revenue is excluded.",
+      "summary_title" : "ManawatuDistrictCouncil -IBU",
+      "sw_conn" : 8379,
+      "water_loss_pct" : 16,
+      "ww_conn" : 8728
+   },
+   "IBUs__Nelson City Council__DIA Assessment Report - Nelson City Council.pdf.txt" : {
+      "assets_pc" : [
+         40767,
+         51111,
+         45647
+      ],
+      "capex_dw" : [
+         39920,
+         45092,
+         46088,
+         131100
+      ],
+      "capex_sw" : [
+         17242,
+         68380,
+         16932,
+         102554
+      ],
+      "capex_total" : [
+         130100,
+         176212,
+         176359,
+         482671
+      ],
+      "capex_ww" : [
+         72938,
+         62740,
+         113339,
+         249017
+      ],
+      "charge_y1" : 1328,
+      "charge_y10" : 2112,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 275,
+      "council_netdebt_rev" : [
+         125,
+         182,
+         162
+      ],
+      "dc_per_conn" : [
+         null,
+         null,
+         22760
+      ],
+      "debt_pc" : [
+         4365,
+         8857,
+         6413
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 21952,
+      "ffo_debt" : [
+         16.1,
+         13.9,
+         15.7
+      ],
+      "file" : "IBUs__Nelson City Council__DIA Assessment Report - Nelson City Council.pdf.txt",
+      "general_comment" : "The plan closely mirrors the 2024-34 LTP, with minimal updates from a financial standpoint. The Plan is assessed as meeting the legislative requirements set out in section 13 of the Preliminary Arrangements Act.",
+      "high_growth" : "No",
+      "investment_comment" : "The Plan demonstrates that Council’s proposed water services investment is sufficient to meet the LOS, regulatory requirements and provide for growth. NCC are investing $482.7m over 10 years, which is 171% of depreciation. The level of renewals expenditure is deemed to be appropriate as it considers the age and condition profile of the assets. The total investment is well above the level of depreciation and the investment in renewals, LOS and growth over the 10-year period results in a slight decline in average remaining asset lives over time.",
+      "los_pct" : 100,
+      "netdebt_rev" : [
+         237,
+         300,
+         263
+      ],
+      "network_age" : [
+         38,
+         32,
+         36
+      ],
+      "opex_pc" : [
+         944,
+         1253,
+         1104
+      ],
+      "pop_growth_pct" : 7.7,
+      "population" : 56469,
+      "price_increase" : [
+         10,
+         1.1,
+         5.79
+      ],
+      "revenue_comment" : "Water Services Delivery Plan pages 106 - 108 Financial measures:",
+      "summary_title" : "Nelson",
+      "sw_conn" : 16140,
+      "water_loss_pct" : 22,
+      "ww_conn" : 24117
+   },
+   "IBUs__Rotorua Lakes District Council__DIA Assessment Report - Rotorua Lakes Council.pdf.txt" : {
+      "assets_pc" : [
+         26607,
+         39772,
+         34766
+      ],
+      "borrowings_text" : "263.8m",
+      "capex_dw" : [
+         25934,
+         23777,
+         56995,
+         106706
+      ],
+      "capex_sw" : [
+         143953,
+         10467,
+         31615,
+         186035
+      ],
+      "capex_total" : [
+         197658,
+         127119,
+         158599,
+         483376
+      ],
+      "capex_ww" : [
+         27771,
+         92875,
+         69989,
+         190635
+      ],
+      "charge_y1" : 2240,
+      "charge_y10" : 3290,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 217,
+      "dc_per_conn" : [
+         null,
+         19259,
+         24410
+      ],
+      "debt_pc" : [
+         7405,
+         8616,
+         8925
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 27185,
+      "ffo_debt" : [
+         8.5,
+         10.4,
+         9.4
+      ],
+      "file" : "IBUs__Rotorua Lakes District Council__DIA Assessment Report - Rotorua Lakes Council.pdf.txt",
+      "general_comment" : "The Plan demonstrates financially sustainability, with sufficient revenue to cover costs, and sufficient investment to meet relevant regulatory standards.",
+      "high_growth" : "No",
+      "investment_comment" : "The Plan demonstrates investment is sufficient to meet requirements of LOS, renewals and enable growth. The Plan notes that growth requirements have been considered through to 2055 for key projects. Expenditure is consistent with RLC’s Infrastructure Strategy and AMP. The average asset remaining life is increasing due to expenditure on renewals and new assets.",
+      "netdebt_rev" : [
+         406,
+         324,
+         374
+      ],
+      "network_age" : [
+         31,
+         27,
+         42
+      ],
+      "opex_pc" : [
+         850,
+         1062,
+         971
+      ],
+      "pop_growth_pct" : 6.1,
+      "population" : 77100,
+      "price_increase" : [
+         16.9,
+         0.3,
+         5.71
+      ],
+      "revenue_comment" : "The average projected charges for water services increase from $2,240 to $3,290, a 46.9% increase over 10 years. The affordability ratio ranges between 2.3% to 2.7% of median household income, roughly aligning to the Department’s guidance of 2.5% of median household income. The Plan shows that projected water services revenues cover the projected costs of delivering water services. Every year of the Plan has a projected operating cash surplus for water services ranging between $20.6m and $41m. There are projected operating surpluses for water services from 2027/28 onwards.",
+      "summary_title" : "RotoruaDistrictCouncil -IBU",
+      "sw_conn" : 24989,
+      "water_loss_pct" : 31.6,
+      "ww_conn" : 25964
+   },
+   "IBUs__South Taranaki District Council__DIA Assessment Report - South Taranaki District Council.pdf.txt" : {
+      "assets_pc" : [
+         41760,
+         53709,
+         47686
+      ],
+      "capex_dw" : [
+         5635,
+         40413,
+         78084,
+         124132
+      ],
+      "capex_sw" : [
+         3054,
+         561,
+         4752,
+         8367
+      ],
+      "capex_ww" : [
+         13455,
+         45442,
+         46582,
+         105479
+      ],
+      "charge_y1" : 867,
+      "charge_y10" : 2001,
+      "consent_compliance" : "YES",
+      "consumption_lpd" : 370,
+      "dc_per_conn" : [
+         null,
+         null,
+         11516
+      ],
+      "debt_pc" : [
+         8974,
+         16788,
+         12519
+      ],
+      "dw_compliance" : "YES",
+      "ffo_debt" : [
+         5.4,
+         9.6,
+         8.45
+      ],
+      "file" : "IBUs__South Taranaki District Council__DIA Assessment Report - South Taranaki District Council.pdf.txt",
+      "financing_comment" : "Projected water services investment of $237.9 million over 10 years is sufficient to meet levels of service, regulatory requirements and",
+      "high_growth" : "No",
+      "investment_comment" : "operating surpluses for water services could be achieved earlier than 2030/31 stated in the Plan.",
+      "netdebt_rev" : [
+         364,
+         386,
+         383
+      ],
+      "network_age" : [
+         33,
+         55,
+         43
+      ],
+      "opex_pc" : [
+         781,
+         1065,
+         878
+      ],
+      "pop_growth_pct" : 0.2,
+      "population" : 29600,
+      "price_increase" : [
+         null,
+         6.6,
+         6.69
+      ],
+      "revenue_comment" : "The Plan clearly states that the projected water services revenues cover the projected costs of delivering water services. We note projected",
+      "summary_title" : "South Taranaki District Council -IBU",
+      "water_loss_pct" : 16
+   },
+   "IBUs__Southland District Council__DIA Assessment Report - Southland District Council.pdf.txt" : {
+      "assets_pc" : [
+         20475,
+         42651,
+         33064
+      ],
+      "capex_dw" : [
+         4334,
+         16924,
+         28212,
+         49470
+      ],
+      "capex_sw" : [
+         474,
+         13885,
+         21090,
+         35449
+      ],
+      "capex_total" : [
+         5861,
+         146506,
+         104180,
+         256547
+      ],
+      "capex_ww" : [
+         1053,
+         115697,
+         54878,
+         171628
+      ],
+      "charge_y1" : 1769,
+      "charge_y10" : 4391,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 307,
+      "dc_per_conn" : [
+         0,
+         0,
+         0
+      ],
+      "debt_pc" : [
+         6818,
+         18580,
+         14773
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 8425,
+      "ffo_debt" : [
+         6,
+         8.6,
+         7.9
+      ],
+      "file" : "IBUs__Southland District Council__DIA Assessment Report - Southland District Council.pdf.txt",
+      "financing_comment" : "a credit rating and lift its borrowing capacity to 280%. The projected borrowings for water services are reasonable and SDC has adequate debt capacity to meet its medium-term needs. SDC has limited debt headroom under the current settings, but it does have the capacity to increase debt",
+      "general_comment" : "The Department’s assessment identified no issues regarding the financial position of SDC. The Plan is assessed as meeting the legislative requirements set out in section 13 of the Preliminary Arrangements Act.",
+      "high_growth" : "No",
+      "investment_comment" : "Water Services Delivery Plan pages 62 - 66 Financial measures:",
+      "netdebt_rev" : [
+         376,
+         438,
+         438
+      ],
+      "network_age" : [
+         38,
+         42,
+         35
+      ],
+      "opex_pc" : [
+         772,
+         1105,
+         931
+      ],
+      "pop_growth_pct" : 10.6,
+      "population" : 33300,
+      "price_increase" : [
+         21,
+         2,
+         12.2
+      ],
+      "revenue_comment" : "Water Services Delivery Plan pages 60 - 61 Financial measures:",
+      "summary_title" : "SouthlandDistrictCouncil -IBU",
+      "sw_conn" : 11081,
+      "water_loss_pct" : 27,
+      "ww_conn" : 10322
+   },
+   "IBUs__Stratford District Council__DIA Assessment Report - Stratford District Council.pdf.txt" : {
+      "assets_pc" : [
+         26692,
+         38203,
+         31035
+      ],
+      "capex_dw" : [
+         null,
+         12231,
+         12994,
+         25225
+      ],
+      "capex_sw" : [
+         null,
+         1103,
+         1386,
+         2489
+      ],
+      "capex_total" : [
+         null,
+         15762,
+         22417,
+         38179
+      ],
+      "capex_ww" : [
+         null,
+         2428,
+         8037,
+         10465
+      ],
+      "charge_y1" : 1365,
+      "charge_y10" : 2907,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 297,
+      "dc_per_conn" : [
+         null,
+         null,
+         null
+      ],
+      "debt_pc" : [
+         5037,
+         8172,
+         6167
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 3125,
+      "ffo_debt" : [
+         10.2,
+         22.7,
+         19
+      ],
+      "file" : "IBUs__Stratford District Council__DIA Assessment Report - Stratford District Council.pdf.txt",
+      "general_comment" : "The Plan provides all the information required under Preliminary Arrangements Act and demonstrates how financially sustainable water services will be supplied to Stratford district.",
+      "high_growth" : "No",
+      "investment_comment" : "The Plan demonstrates investment is sufficient to deliver the required LOS, renewals and to enable growth. The asset sustainability ratio fluctuates over the 10-year period and overall planned renewals investment is higher than depreciation. The asset investment ratio over the 10-year period is positive and unchanged from the infrastructure strategy, LTP and AMP. Asset consumption is consistent across the 10-year period indicating that the average age of assets remains constant.",
+      "los_pct" : 89.5,
+      "netdebt_rev" : [
+         380,
+         248,
+         280
+      ],
+      "network_age" : [
+         28,
+         50,
+         44
+      ],
+      "opex_pc" : [
+         469,
+         718,
+         662
+      ],
+      "pop_growth_pct" : 3.7,
+      "population" : 10597,
+      "price_increase" : [
+         14.7,
+         7.7,
+         9.37
+      ],
+      "revenue_comment" : "The Plan demonstrates sufficient revenue will be collected to cover costs and allow the necessary investment to support growth and meet regulatory standards. Projected revenues will cover costs of water services throughout the 10-year Plan. The average projected charges for water services starts at $1,365 and rises to $2,907 in 2033/34. Affordability is assessed at a three waters level and aligns with the Departmental guidance of 2.5% of the median income. SDC has cash surpluses forecast throughout the Plan and projected operating surpluses for water services are forecast from 2026/2027.",
+      "summary_title" : "Stratford District Council",
+      "sw_conn" : 2813,
+      "ww_conn" : 2765
+   },
+   "IBUs__Tasman District Council__DIA Assessment Report - Tasman District Council.pdf.txt" : {
+      "borrowings_text" : "296.5m",
+      "charge_y1" : 2268,
+      "charge_y10" : 5213,
+      "file" : "IBUs__Tasman District Council__DIA Assessment Report - Tasman District Council.pdf.txt",
+      "financing_comment" : "The Plan confirms sufficient funding and financing can be secured to deliver water services. Projected borrowings for water services are $296.5m over the 10 years of the Plan. TDC’s projected council borrowings are within the 280% whole of council borrowing limits of the LGFA. Projected water services borrowings remain within the 500% debt to revenue internal policy limit peaking at 405% in 2033/34. There is sufficient borrowing headroom. The FFO metric is not assessed as this is an IBU, however TDC’s FFO is greater than 10% and could support a standalone CCO.",
+      "general_comment" : "The Plan is assessed as meeting the legislative requirements set out in section 13 of the Preliminary Arrangements Act.",
+      "investment_comment" : "– The 10-year capital programme includes sufficient investment of $662m to meet LOS, regulatory requirements and provide for growth; and •",
+      "revenue_comment" : "The average projected water services charges per connection start at $2,268 rising to $5,213 over the 10 years, an increase of 130%. Affordability rises from 2.6% to 5% of median household income over the 10 years. There is a projected operating cash surplus for water services every year of the Plan and TDC have projected operating surpluses for water services from 2026/27 onwards."
+   },
+   "IBUs__TaupÅ District Council__DIA Assessment Report - TaupÅ District Council.pdf.txt" : {
+      "assets_pc" : [
+         22990,
+         33764,
+         29483
+      ],
+      "capex_dw" : [
+         32287,
+         78984,
+         106423,
+         217694
+      ],
+      "capex_sw" : [
+         null,
+         21648,
+         2144,
+         23792
+      ],
+      "capex_total" : [
+         57339,
+         119536,
+         152612,
+         329487
+      ],
+      "capex_ww" : [
+         25052,
+         18904,
+         44045,
+         88001
+      ],
+      "charge_y1" : 2034,
+      "charge_y10" : 3451,
+      "consent_compliance" : "YES",
+      "consumption_lpd" : 388,
+      "dc_per_conn" : [
+         null,
+         null,
+         10926
+      ],
+      "debt_pc" : [
+         6625,
+         7956,
+         8014
+      ],
+      "dw_compliance" : "YES",
+      "ffo_debt" : [
+         10.7,
+         24.2,
+         14.4
+      ],
+      "file" : "IBUs__TaupÅ District Council__DIA Assessment Report - TaupÅ District Council.pdf.txt",
+      "financing_comment" : "TDC has sufficient funding and financing to deliver water services and their net debt to revenue is well within the whole of council LGFA borrowing limits. The water services net debt to revenue shows a reducing trend over the planned period and is within appropriate internal borrowing limits. The FFO to net debt is expected to increase from 10.7% in 2024/25 to 24.2% in 2033/34.",
+      "general_comment" : "requirements set out in section 13 of the Preliminary Arrangements Act. It is recommended that the following areas will be monitored during implementation: • Investment to meet population growth demands and the implementation of planned growth projects; and • Implementation of the planned compliance upgrade projects to ensure compliance with drinking water regulations.",
+      "high_growth" : "No",
+      "investment_comment" : "TDC’s projected water services investment is sufficient to meet LOS, regulatory requirements and provide for growth. The total water services investment required over 10 years is consistent with their Infrastructure Strategy. The renewals strategy has been developed considering criticality and condition, with a focus on renewing water pipes in poor condition. Only a few stormwater assets require renewal due to their age or condition. The average remaining life of TDC’s assets is increasing due to expenditure on renewals, LOS and growth projects.",
+      "los_pct" : 4,
+      "netdebt_rev" : [
+         327,
+         205,
+         301
+      ],
+      "network_age" : [
+         31,
+         39,
+         43
+      ],
+      "opex_pc" : [
+         778,
+         1068,
+         996
+      ],
+      "pop_growth_pct" : 16.9,
+      "population" : 41400,
+      "price_increase" : [
+         null,
+         3.5,
+         6.06
+      ],
+      "revenue_comment" : "The projected water services revenues cover the projected costs of delivering water services throughout the plan, with a positive operating surplus ratio and cash a surplus every year. The average three waters charge per connection of $2,034 in 2024/25 rises to $3,451 in 2033/34.",
+      "summary_title" : "Taupo District Council -IBU",
+      "sw_conn" : 24297
+   },
+   "IBUs__Thames-Coromandel District Council__DIA Assessment Report - Thames-Coromandel District Council.pdf.txt" : {
+      "assets_pc" : [
+         28604,
+         37068,
+         32865
+      ],
+      "borrowings_text" : "73.0m",
+      "capex_dw" : [
+         8038,
+         44306,
+         46095,
+         98439
+      ],
+      "capex_sw" : [
+         2233,
+         27331,
+         36548,
+         66112
+      ],
+      "capex_total" : [
+         19449,
+         97942,
+         151070,
+         268461
+      ],
+      "capex_ww" : [
+         9178,
+         26305,
+         68427,
+         103910
+      ],
+      "charge_y1" : 1975,
+      "charge_y10" : 3255,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 484,
+      "council_netdebt_rev" : [
+         20,
+         38,
+         39
+      ],
+      "dc_per_conn" : [
+         null,
+         null,
+         24028
+      ],
+      "debt_pc" : [
+         5395,
+         6875,
+         6464
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 20040,
+      "ffo_debt" : [
+         17.1,
+         24.1,
+         21.9
+      ],
+      "file" : "IBUs__Thames-Coromandel District Council__DIA Assessment Report - Thames-Coromandel District Council.pdf.txt",
+      "high_growth" : "No",
+      "investment_comment" : "investment that meets LOS, regulatory requirements and provides for growth. Actions have been identified in the implementation plan to achieve financially sustainable delivery of water services and risks are identified in the Plan as well as mitigations.",
+      "los_pct" : 67,
+      "netdebt_rev" : [
+         179,
+         158,
+         169
+      ],
+      "network_age" : [
+         34,
+         36,
+         43
+      ],
+      "opex_pc" : [
+         1044,
+         1429,
+         1303
+      ],
+      "pop_growth_pct" : 4.1,
+      "population" : 31463,
+      "price_increase" : [
+         11.7,
+         2.6,
+         6.4
+      ],
+      "revenue_comment" : "The Plan explains how the delivery of TCDC’s water services will be financially sustainable and that revenue is sufficient to cover the long-term",
+      "summary_title" : "Thames-Coromandel District Council",
+      "sw_conn" : 23155,
+      "ww_conn" : 19675
+   },
+   "IBUs__Waimakariri District Council__DIA Assessment Report - Waimakariri District Council.pdf.txt" : {
+      "assets_pc" : [
+         44597,
+         50853,
+         48500
+      ],
+      "consent_compliance" : "YES",
+      "consumption_lpd" : 349,
+      "dc_per_conn" : [
+         44597,
+         50853,
+         48500
+      ],
+      "debt_pc" : [
+         3973,
+         5178,
+         5082
+      ],
+      "dw_compliance" : "YES",
+      "file" : "IBUs__Waimakariri District Council__DIA Assessment Report - Waimakariri District Council.pdf.txt",
+      "financing_comment" : "• Renewal of expiring consents",
+      "investment_comment" : "is met. Sufficient funding and financing can be secured to deliver water services with a high level of headroom. The projected council borrowings and water services borrowings are within the limits. The assessment identified no issues with WDC’s financial position, and the approach used for FFO is consistent with WDC’s financial strategy of depreciation funding being invested at interest rates higher than inflation over the life of the assets. The requirement for",
+      "population" : 71000,
+      "revenue_comment" : "during implementation:",
+      "summary_title" : "WaimakaririDistrict Council",
+      "water_loss_pct" : 22.27
+   },
+   "IBUs__Waimate District Council__DIA Assessment Report - Waimate District Council.pdf.txt" : {
+      "assets_pc" : [
+         15183,
+         23047,
+         19577
+      ],
+      "capex_dw" : [
+         3166,
+         9374,
+         15075,
+         27615
+      ],
+      "capex_sw" : [
+         203,
+         303,
+         96,
+         602
+      ],
+      "capex_total" : [
+         4513,
+         10220,
+         25286,
+         40019
+      ],
+      "capex_ww" : [
+         1144,
+         543,
+         10115,
+         11802
+      ],
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 463,
+      "council_netdebt_rev" : [
+         27,
+         37,
+         46
+      ],
+      "dc_per_conn" : [
+         15183,
+         23047,
+         19577
+      ],
+      "debt_pc" : [
+         1474,
+         4927,
+         4311
+      ],
+      "dw_compliance" : "Partial",
+      "ffo_debt" : [
+         15,
+         9.6,
+         10.1
+      ],
+      "file" : "IBUs__Waimate District Council__DIA Assessment Report - Waimate District Council.pdf.txt",
+      "financing_comment" : "The Plan confirms sufficient funding and financing can be secured to deliver water services. Total water debt is forecast to increase from $9.3m to $26.6m across the period. Projected whole of Council borrowings including water related borrowings are within LGFA lending limits of 175% net debt to revenue. Projected water services net debt to operating revenue reaches 328% in the assessment period but remains within the 500% water debt to operating revenue limit. Water services borrowing headroom decreases from $16.7m in 2024/25 to $13.9m in 2033/34 however WDC has significant borrowing headroom across the 10-year period.",
+      "general_comment" : "The Plan meets requirements and is supported by external third-party input.",
+      "high_growth" : "No",
+      "investment_comment" : "The Plan demonstrates investment is sufficient to meet requirements of LOS, renewals and enable growth. The asset consumption ratio is stable across the Plan. Renewals are sufficient to meet requirements, and the Plan is consistent with AMPs, infrastructure strategies and the reports provided by WDC. The asset consumption ratio decreases slightly which is not considered material.",
+      "los_pct" : 83,
+      "netdebt_rev" : [
+         179,
+         328,
+         299
+      ],
+      "network_age" : [
+         27,
+         58,
+         42
+      ],
+      "opex_pc" : [
+         209,
+         244,
+         231
+      ],
+      "pop_growth_pct" : 4.1,
+      "population" : 8121,
+      "price_increase" : [
+         null,
+         2.6,
+         5.36
+      ],
+      "revenue_comment" : "Water Services Delivery Plan pages 59 - 60 Financial measures:",
+      "summary_title" : "WaimateDistrictCouncil-IBU",
+      "sw_conn" : 1845,
+      "water_loss_pct" : 17,
+      "ww_conn" : 1845
+   },
+   "IBUs__WhakatÄne District Council__DIA Assessment Report - WhakatÄne District Council.pdf.txt" : {
+      "assets_pc" : [
+         28091,
+         40790,
+         34422
+      ],
+      "capex_dw" : [
+         760,
+         7065,
+         79389,
+         87214
+      ],
+      "capex_sw" : [
+         null,
+         315,
+         17435,
+         17750
+      ],
+      "capex_total" : [
+         25847,
+         83716,
+         152134,
+         261697
+      ],
+      "capex_ww" : [
+         25087,
+         76336,
+         55310,
+         156733
+      ],
+      "charge_pct_income" : [
+         2.2,
+         3.6,
+         2.91
+      ],
+      "charge_y1" : 2041,
+      "charge_y10" : 4411,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 420,
+      "dc_per_conn" : [
+         3126,
+         8371,
+         5265
+      ],
+      "debt_pc" : [
+         6783,
+         17052,
+         12532
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 13200,
+      "ffo_debt" : [
+         6,
+         8.2,
+         6.1
+      ],
+      "file" : "IBUs__WhakatÄne District Council__DIA Assessment Report - WhakatÄne District Council.pdf.txt",
+      "high_growth" : "No",
+      "investment_comment" : "Water Services Delivery Plan page 124 Financial measures:",
+      "los_pct" : 92,
+      "netdebt_rev" : [
+         355,
+         425,
+         429
+      ],
+      "network_age" : [
+         35,
+         49,
+         43
+      ],
+      "opex_pc" : [
+         707,
+         1050,
+         863
+      ],
+      "pop_growth_pct" : 7.4,
+      "population" : 39665,
+      "price_increase" : [
+         12.9,
+         8.5,
+         9.34
+      ],
+      "revenue_comment" : "The average charge per connection will increase from $2,041 to $4,411 with increases peaking at 13.3% in 2025/26 before stabilising at approximately 8% in the outer years. There is a projected operating cash surplus for water services every year, totalling $183.9m across the 10 years, and an operating deficit for all years except 2033/34. We note WDC considers these deficits to be appropriate and that depreciation costs and renewals are the drivers.",
+      "summary_title" : "WhakataneDistrictCouncil -IBU",
+      "sw_conn" : 10674,
+      "ww_conn" : 12240
+   },
+   "IBUs__ÅpÅtiki District Council__DIA Assessment Report - ÅpÅtiki District Council.pdf.txt" : {
+      "assets_pc" : [
+         42833,
+         66584,
+         53867
+      ],
+      "borrowings_text" : "52m",
+      "capex_dw" : [
+         58,
+         4806,
+         9970,
+         14834
+      ],
+      "capex_sw" : [
+         3132,
+         5196,
+         7393,
+         15721
+      ],
+      "capex_total" : [
+         15896,
+         18634,
+         35431,
+         69961
+      ],
+      "capex_ww" : [
+         12706,
+         8632,
+         18068,
+         39406
+      ],
+      "charge_y1" : 2175,
+      "charge_y10" : 5485,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 213,
+      "dc_per_conn" : [
+         null,
+         null,
+         52578
+      ],
+      "debt_pc" : [
+         9429,
+         20962,
+         15814
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 2834,
+      "ffo_debt" : [
+         3.1,
+         9.8,
+         6.5
+      ],
+      "file" : "IBUs__ÅpÅtiki District Council__DIA Assessment Report - ÅpÅtiki District Council.pdf.txt",
+      "financing_comment" : "The Plan confirms sufficient funding and financing can be secured to deliver water services. The projected whole of council borrowings is within the internal limit of 150% and LGFA’s limit of 175% net debt to revenue. Projected borrowings for water services are $52m over 10 years and",
+      "general_comment" : "The Plan demonstrates",
+      "high_growth" : "No",
+      "investment_comment" : "Water Services Delivery Plan pages 94 - 97 Financial measures:",
+      "netdebt_rev" : [
+         507,
+         472,
+         536
+      ],
+      "network_age" : [
+         41,
+         62,
+         53
+      ],
+      "opex_pc" : [
+         988,
+         1102,
+         959
+      ],
+      "pop_growth_pct" : 14.4,
+      "population" : 10400,
+      "price_increase" : [
+         null,
+         10.5,
+         11.8
+      ],
+      "revenue_comment" : "The average projected charges for water services rise from $2,175 to $5,485, an increase of 152% over 10 years. Water charges as a percentage",
+      "summary_title" : "OpotikiDistrictCouncil -IBU",
+      "sw_conn" : 1851,
+      "water_loss_pct" : 1.2,
+      "ww_conn" : 1851
+   },
+   "Multi Council WSOs__Central Districts Water__Planning and Accountability__DIA Assessment Report - Central Districts Grouping.pdf.txt" : {
+      "assets_pc" : [
+         27808,
+         48311,
+         38075
+      ],
+      "capex_dw" : [
+         114534,
+         104078,
+         141846,
+         360458
+      ],
+      "capex_sw" : [
+         81990,
+         65394,
+         6280,
+         153664
+      ],
+      "capex_total" : [
+         379639,
+         768143,
+         288458,
+         1436240
+      ],
+      "capex_ww" : [
+         183115,
+         598671,
+         140332,
+         922118
+      ],
+      "charge_y1" : 1560,
+      "charge_y10" : 3374,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 277,
+      "dc_per_conn" : [
+         null,
+         null,
+         7749
+      ],
+      "debt_pc" : [
+         4188,
+         16667,
+         10954
+      ],
+      "dw_compliance" : "Yes",
+      "ffo_debt" : [
+         20.3,
+         8.5,
+         12.3
+      ],
+      "file" : "Multi Council WSOs__Central Districts Water__Planning and Accountability__DIA Assessment Report - Central Districts Grouping.pdf.txt",
+      "financing_comment" : "The Plan confirms sufficient funding and financing can be secured to deliver water services with projected borrowings of $991.2m over the 10 years. All councils are within the whole of Council net debt to operating revenue ratios over the Plan. The headroom assessed correctly against the FFO to net debt percentage indicates that pricing is optimised within financing constraints. The FFO is above the minimum of 8% FFO to debt percentage covenant set by LGFA.",
+      "high_growth" : "No",
+      "investment_comment" : "The Plan demonstrates that investment is sufficient to meet LOS, regulatory requirements and provide for growth and is consistent with AMPs and Infrastructure Strategies. The average asset remaining lives will increase due to investment in renewals and new assets.",
+      "netdebt_rev" : [
+         257,
+         526,
+         438
+      ],
+      "network_age" : [
+         33,
+         33,
+         47
+      ],
+      "opex_pc" : [
+         598,
+         989,
+         813
+      ],
+      "pop_growth_pct" : 10.5,
+      "population" : 149492,
+      "price_increase" : [
+         null,
+         4.1,
+         8.24
+      ],
+      "revenue_comment" : "The average projected charges for the WSCCO start at $1,560 and rise to $3,374 over the 10 years, an increase of 116%. The Plan describes sufficient revenue to cover the projected costs of delivering the three waters services for the WSCCO. There are cash surpluses throughout the Plan and there are also operating surpluses.",
+      "summary_title" : "Palmerston North,Horowhenua,&RangitikeiWSCCO",
+      "sw_conn" : 78776,
+      "ww_conn" : 51358
+   },
+   "Multi Council WSOs__Central South Island Water__Planning and Accountability__DIA Assessment Report - Mackenzie District Council - amended.pdf.txt" : {
+      "assets_pc" : [
+         31718,
+         39883,
+         36472
+      ],
+      "capex_dw" : [
+         12595,
+         62535,
+         106468,
+         181598
+      ],
+      "capex_sw" : [
+         null,
+         null,
+         null,
+         null
+      ],
+      "capex_total" : [
+         48883,
+         74854,
+         157107,
+         280844
+      ],
+      "capex_ww" : [
+         36288,
+         12319,
+         50639,
+         99246
+      ],
+      "charge_y1" : 1420,
+      "charge_y10" : 2742,
+      "consent_compliance" : "Yes",
+      "dc_per_conn" : [
+         null,
+         2932,
+         2639
+      ],
+      "debt_pc" : [
+         5634,
+         9123,
+         8362
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 25234,
+      "file" : "Multi Council WSOs__Central South Island Water__Planning and Accountability__DIA Assessment Report - Mackenzie District Council - amended.pdf.txt",
+      "financing_comment" : "include the investment plan for the WSCCO, and hence the asset sustainability, investment and consumption ratios reflect the WSCCO investment plan. The amended Plan recognises that the capital programme, particularly wastewater upgrades cannot be reliably delivered",
+      "general_comment" : "The Plan shows MDC’s three waters activities demonstrate",
+      "high_growth" : "No",
+      "investment_comment" : "additions, removals, or rescoping. However, the Plan does reference that by participating in the WSCCO, the revenue modelling structure, financing capacity and delivery structure has changed to provide more certainty on delivery of the programme. The amended Plan does",
+      "netdebt_rev" : [
+         331,
+         320,
+         365
+      ],
+      "opex_pc" : [
+         422,
+         772,
+         690
+      ],
+      "pop_growth_pct" : 2.5,
+      "population" : 52662,
+      "price_increase" : [
+         8.7,
+         3.56,
+         8.15
+      ],
+      "revenue_comment" : "Water Services Delivery Plan pages 32 - 33 Financial measures:",
+      "summary_title" : "Mackenzie",
+      "sw_conn" : null,
+      "ww_conn" : 19373
+   },
+   "Multi Council WSOs__Central South Island Water__Planning and Accountability__DIA Assessment Report - Timaru District Council.pdf.txt" : {
+      "assets_pc" : [
+         16077,
+         19902,
+         18273
+      ],
+      "capex_dw" : [
+         7897,
+         54923,
+         101125,
+         163945
+      ],
+      "capex_sw" : [
+         null,
+         null,
+         null,
+         null
+      ],
+      "capex_total" : [
+         15642,
+         56367,
+         146021,
+         218030
+      ],
+      "capex_ww" : [
+         7745,
+         1444,
+         44896,
+         54085
+      ],
+      "charge_y1" : 1416,
+      "charge_y10" : 2588,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 299,
+      "dc_per_conn" : [
+         0,
+         0,
+         0
+      ],
+      "debt_pc" : [
+         2867,
+         4126,
+         3926
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 22052,
+      "ffo_debt" : [
+         12.1,
+         13.2,
+         10.5
+      ],
+      "file" : "Multi Council WSOs__Central South Island Water__Planning and Accountability__DIA Assessment Report - Timaru District Council.pdf.txt",
+      "financing_comment" : "the assets may require increased renewals consideration. T The asset average life remaining is decreasing and continued investment beyond 2033/34 is required to maintain service levels and manage asset consumption.",
+      "general_comment" : "The Plan demonstrates",
+      "high_growth" : "No",
+      "investment_comment" : "investment. The asset sustainability ratio fluctuates negatively as investment is below depreciation. TDC have stated that the renewals profile is at low risk of material change because the rate of replacement is exceeding the rate of aging overall. However, we note the increasing age of",
+      "los_pct" : 93.8,
+      "netdebt_rev" : [
+         337,
+         298,
+         340
+      ],
+      "network_age" : [
+         46,
+         60,
+         null
+      ],
+      "opex_pc" : [
+         207,
+         388,
+         353
+      ],
+      "pop_growth_pct" : 6.1,
+      "population" : 47547,
+      "price_increase" : [
+         null,
+         1.72,
+         6.69
+      ],
+      "revenue_comment" : "Water Services Delivery Plan pages 63 - 66 Financial measures:",
+      "summary_title" : "Timaru",
+      "sw_conn" : 15961,
+      "water_loss_pct" : 28,
+      "ww_conn" : 16414
+   },
+   "Multi Council WSOs__Coast Waters__Planning and Accountability__DIA Assessment Report - West Coast grouping.pdf.txt" : {
+      "assets_pc" : [
+         31582,
+         50779,
+         41361
+      ],
+      "borrowings_text" : "92.6m",
+      "capex_dw" : [
+         2547,
+         41878,
+         65222,
+         109646
+      ],
+      "capex_sw" : [
+         300,
+         16001,
+         28654,
+         44955
+      ],
+      "capex_total" : [
+         16241,
+         89748,
+         159323,
+         265312
+      ],
+      "capex_ww" : [
+         13394,
+         31870,
+         65447,
+         110711
+      ],
+      "charge_pct_income" : [
+         2.05,
+         3.13,
+         2.69
+      ],
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 770,
+      "dc_per_conn" : [
+         null,
+         6421,
+         9900
+      ],
+      "debt_pc" : [
+         4656,
+         14950,
+         11076
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 12206,
+      "ffo_debt" : [
+         16.6,
+         10.5,
+         10
+      ],
+      "file" : "Multi Council WSOs__Coast Waters__Planning and Accountability__DIA Assessment Report - West Coast grouping.pdf.txt",
+      "financing_comment" : "first three years is between 61% and 137%, remaining within LGFA 175% net debt to revenue covenant. The Plan does not show the whole of council borrowings after the formation of the WSCCO. From 2027/28 the WSCCO ranges between 374% to 413% over the seven years,",
+      "general_comment" : "The Department’s assessment identified no issues regarding the financial position of BDC, GDC and WDC. The Plan is assessed as meeting the legislative requirements set out in section 13 of the Preliminary Arrangements Act.",
+      "high_growth" : "No",
+      "investment_comment" : "Water Services Delivery Plan pages 168 - 173 Financial measures:",
+      "netdebt_rev" : [
+         257,
+         389,
+         364
+      ],
+      "network_age" : [
+         33,
+         34,
+         49
+      ],
+      "opex_pc" : [
+         751,
+         1125,
+         1085
+      ],
+      "pop_growth_pct" : 5.1,
+      "population" : 32701,
+      "price_increase" : [
+         null,
+         null,
+         7.08
+      ],
+      "revenue_comment" : "Water Services Delivery Plan pages 161 - 167 Financial measures:",
+      "sw_conn" : 16848,
+      "ww_conn" : 12971
+   },
+   "Multi Council WSOs__IAWAI__Planning and Accountability__DIA Assessment Report - Hamilton City and Waikato District.pdf.txt" : {
+      "assets_pc" : [
+         24463,
+         53678,
+         38376
+      ],
+      "capex_ww" : [
+         1247102,
+         185386,
+         419142,
+         1851630
+      ],
+      "charge_y1" : 1285,
+      "charge_y10" : 4347,
+      "consent_compliance" : "YES",
+      "consumption_lpd" : 240,
+      "dc_per_conn" : [
+         24463,
+         53678,
+         38376
+      ],
+      "debt_pc" : [
+         5638,
+         17294,
+         12790
+      ],
+      "dw_compliance" : "YES",
+      "file" : "Multi Council WSOs__IAWAI__Planning and Accountability__DIA Assessment Report - Hamilton City and Waikato District.pdf.txt",
+      "financing_comment" : "community the other ratios for financial sustainability are reasonable. The plan projects above 17% increases for the first five years. The fact",
+      "investment_comment" : "Stormwater is only achieved near the end of the 10-year period. The increase in charges over 10 years is 240% (meaning the consumers are paying 3.4 times what they pay currently), so we question the affordability of the service. If that level of increase is sustainable for the",
+      "population" : 222685,
+      "revenue_comment" : "The plan clearly articulates that the CCO’s projected water services revenues cover the projected costs of delivering water services. However,",
+      "summary_title" : "Hamilton CityCounciland Waikato District Council",
+      "water_loss_pct" : 15
+   },
+   "Multi Council WSOs__KaikÅura Hurunui Water Services__Planning and Accountability__DIA Assessment Report - Hurunui and KaikÅura.pdf.txt" : {
+      "assets_pc" : [
+         21605,
+         25453,
+         24000
+      ],
+      "capex_total" : [
+         31824,
+         55192,
+         57991,
+         145007
+      ],
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 254,
+      "council_netdebt_rev" : [
+         119,
+         0,
+         29
+      ],
+      "dc_per_conn" : [
+         21605,
+         25453,
+         24000
+      ],
+      "debt_pc" : [
+         5317,
+         8182,
+         7704
+      ],
+      "dw_compliance" : "Yes",
+      "file" : "Multi Council WSOs__KaikÅura Hurunui Water Services__Planning and Accountability__DIA Assessment Report - Hurunui and KaikÅura.pdf.txt",
+      "high_growth" : "No",
+      "investment_comment" : "Water Services Delivery Plan pages 55 to 56 Financial measures:",
+      "network_age" : [
+         28,
+         24,
+         21
+      ],
+      "opex_pc" : [
+         809,
+         823,
+         818
+      ],
+      "population" : 18914,
+      "price_increase" : [
+         null,
+         6.9,
+         6.11
+      ],
+      "revenue_comment" : "Water Services Delivery Plan pages 52 to 54 Financial measures:",
+      "summary_title" : "Hurunui Kaikōura CCO",
+      "water_loss_pct" : 20
+   },
+   "Multi Council WSOs__Northland Water__Planning and Accountability__DIA Assessment Report - Northland grouping.pdf.txt" : {
+      "assets_pc" : [
+         14972,
+         20316,
+         18830
+      ],
+      "borrowings_text" : "459.3m",
+      "capex_dw" : [
+         94997,
+         124646,
+         211460,
+         431103
+      ],
+      "capex_total" : [
+         321551,
+         291686,
+         387737,
+         1000974
+      ],
+      "capex_ww" : [
+         226554,
+         167040,
+         176277,
+         569871
+      ],
+      "charge_y1" : 438,
+      "charge_y10" : 805,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 221,
+      "dc_per_conn" : [
+         null,
+         null,
+         10067
+      ],
+      "debt_pc" : [
+         1692,
+         5338,
+         4620
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 42354,
+      "ffo_debt" : [
+         22,
+         13.5,
+         18.91
+      ],
+      "file" : "Multi Council WSOs__Northland Water__Planning and Accountability__DIA Assessment Report - Northland grouping.pdf.txt",
+      "financing_comment" : "The projected borrowings for water services are $459.3m over the 10 years. The Plan confirms that sufficient funding and financing can be secured to deliver water services. The projected water services borrowings are within the LGFA borrowing limits and there is sufficient borrowing headroom in the Plan. The FFO to net debt percentage is high to begin with as WDC does not have water or wastewater debt allocated to it.",
+      "general_comment" : "investment is sufficient to meet levels of service, regulatory requirements and to provide for growth. The Plan states appropriate actions required to achieve financially sustainable delivery of water services. The risks and constraints for the WSCCO are sufficiently outlined in the Plan.",
+      "investment_comment" : "Water Services Delivery Plan pages 63 - 64 Financial measures:",
+      "netdebt_rev" : [
+         191,
+         294,
+         265
+      ],
+      "network_age" : [
+         28,
+         34,
+         null
+      ],
+      "opex_pc" : [
+         616,
+         654,
+         621
+      ],
+      "pop_growth_pct" : 7.8,
+      "population" : 200800,
+      "price_increase" : [
+         5.1,
+         1.6,
+         3.85
+      ],
+      "revenue_comment" : "The average projected charges for the WSCCO are $2,852 in 2024/25 (2.6% of the median household income) and increase to $3,807 by 2033/34 (2.8% of median household income). Projected water services revenue covers the projected costs of delivering water services. There are projected operating cash surpluses for water services throughout the Plan and projected operating deficits for water services in the last four years are due to depreciation costs increasing over the 10-years as the network value increases.",
+      "summary_title" : "Northland Regional-WSCCO",
+      "sw_conn" : null,
+      "water_loss_pct" : 30
+   },
+   "Multi Council WSOs__Ruapehu and Whanganui__Planning and Accountability__DIA Assessment Report - Whanganui and Ruapehu District Council.pdf.txt" : {
+      "assets_pc" : [
+         29299,
+         37287,
+         32592
+      ],
+      "capex_dw" : [
+         1072,
+         23531,
+         38552,
+         63155
+      ],
+      "capex_sw" : [
+         16719,
+         25823,
+         10554,
+         53096
+      ],
+      "capex_total" : [
+         26074,
+         158748,
+         84729,
+         269551
+      ],
+      "capex_ww" : [
+         8283,
+         109394,
+         35623,
+         153300
+      ],
+      "charge_y1" : 1824,
+      "charge_y10" : 2944,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 286,
+      "dc_per_conn" : [
+         null,
+         null,
+         3171
+      ],
+      "debt_pc" : [
+         5568,
+         8606,
+         7376
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 25786,
+      "ffo_debt" : [
+         5.5,
+         11.6,
+         8.1
+      ],
+      "file" : "Multi Council WSOs__Ruapehu and Whanganui__Planning and Accountability__DIA Assessment Report - Whanganui and Ruapehu District Council.pdf.txt",
+      "financing_comment" : "compliance. This investment profile aligns to the LTP budgets and is consistent with the investment priorities identified. The asset consumption",
+      "general_comment" : "The Plan covers detail for the three water services for each council but only gives the overall financials for the joint WSCCO. The totals for the WSCCO reconcile to the sum of the individual councils, so for analysis purposes we have been able to calculate the detail for the WSCCO. The",
+      "high_growth" : "No",
+      "investment_comment" : "years which is $86.2m above depreciation. The level of renewals expenditure is significantly lower than projected depreciation. This reflects the relatively young age of a portion of the WDC wastewater and stormwater network and the focus on LOS improvements to meet regulatory",
+      "los_pct" : 76,
+      "netdebt_rev" : [
+         364,
+         357,
+         377
+      ],
+      "network_age" : [
+         36,
+         52,
+         34
+      ],
+      "opex_pc" : [
+         758,
+         793,
+         797
+      ],
+      "pop_growth_pct" : 3.3,
+      "population" : 64208,
+      "price_increase" : [
+         null,
+         5.09,
+         4.92
+      ],
+      "revenue_comment" : "Water Services Delivery Plan pages 117 - 119 Financial measures:",
+      "summary_title" : "Whanganui & Ruapehu District Councils",
+      "sw_conn" : 22922,
+      "water_loss_pct" : 30,
+      "ww_conn" : 21854
+   },
+   "Multi Council WSOs__Southern Waters__Planning and Accountability__DIA Assessment Report - Southern Water Done Well.pdf.txt" : {
+      "assets_pc" : [
+         27435,
+         40751,
+         34032
+      ],
+      "capex_dw" : [
+         45429,
+         106348,
+         104435,
+         256212
+      ],
+      "capex_sw" : [
+         199,
+         47558,
+         18988,
+         66745
+      ],
+      "capex_total" : [
+         99602,
+         249410,
+         210297,
+         559309
+      ],
+      "capex_ww" : [
+         53974,
+         95504,
+         86874,
+         236352
+      ],
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 503,
+      "dc_per_conn" : [
+         27435,
+         40751,
+         34032
+      ],
+      "debt_pc" : [
+         7067,
+         15048,
+         11713
+      ],
+      "dw_compliance" : "Yes",
+      "file" : "Multi Council WSOs__Southern Waters__Planning and Accountability__DIA Assessment Report - Southern Water Done Well.pdf.txt",
+      "financing_comment" : "factors (e.g. consents) of existing assets, deliverability, and affordability. The average life of assets is increasing due to expenditure levels for renewals and LOS projects. The forecasted renewals are based on asset age, meaning renewal expenditure may not match the depreciation in",
+      "high_growth" : "No",
+      "investment_comment" : "Total water services investment required over 10 years is $560m. The Plan includes consideration of criticality, performance, age, and external",
+      "los_pct" : 60,
+      "netdebt_rev" : [
+         394,
+         401,
+         385
+      ],
+      "network_age" : [
+         36,
+         40,
+         38
+      ],
+      "opex_pc" : [
+         833,
+         1526,
+         1378
+      ],
+      "population" : 58230,
+      "price_increase" : [
+         32.9,
+         3.3,
+         11.2
+      ],
+      "revenue_comment" : "The average projected charges for water services are $1,763 in 2024/25 increasing to $3,705 in 2033/34, representing an average annual increase of 11.2% over the 10 years. The first four years have significant price increases going from 32.9% in 2026/27decreasing to 15.6% in 2027/28, 7.8% in 2028/29, and 0.8% in 2029/30. The Plan has projected operating surpluses (excluding capital revenues) for water services from 2027/28 onwards and a projected operating cash surplus every year. We recommend that affordability and pricing are monitored during implementation. Page 5 of 26 Section Commentary",
+      "summary_title" : "Southern Water DoneWell-CCO",
+      "sw_conn" : 25519,
+      "ww_conn" : 21817
+   },
+   "Multi Council WSOs__Southern Waters__Planning and Accountability__DIA Assessment Report - Waitaki District Council.pdf.txt" : {
+      "assets_pc" : [
+         28174,
+         45059,
+         36558
+      ],
+      "capex_dw" : [
+         43222,
+         179127,
+         139996,
+         362345
+      ],
+      "capex_sw" : [
+         125,
+         61164,
+         23588,
+         84877
+      ],
+      "capex_total" : [
+         94803,
+         386274,
+         310724,
+         791801
+      ],
+      "capex_ww" : [
+         51456,
+         145983,
+         147140,
+         344579
+      ],
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 510,
+      "dc_per_conn" : [
+         null,
+         10428,
+         8696
+      ],
+      "debt_pc" : [
+         5215,
+         14727,
+         10232
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 35824,
+      "file" : "Multi Council WSOs__Southern Waters__Planning and Accountability__DIA Assessment Report - Waitaki District Council.pdf.txt",
+      "financing_comment" : "of 2.5% for two waters. The Plan shows SW projected operating surpluses (excluding capital revenues) for water services from 2027/28 onwards and a projected operating cash surplus every year.",
+      "investment_comment" : "Water Services Delivery Plan pages 65 to 71 Financial measures:",
+      "los_pct" : 60,
+      "netdebt_rev" : [
+         320,
+         441,
+         377
+      ],
+      "network_age" : [
+         35,
+         44,
+         43
+      ],
+      "opex_pc" : [
+         850,
+         1304,
+         1255
+      ],
+      "population" : 83164,
+      "price_increase" : [
+         36.9,
+         3.3,
+         11.6
+      ],
+      "revenue_comment" : "Water Services Delivery Plan pages 60 to 64 Financial measures:",
+      "summary_title" : "Updated",
+      "sw_conn" : 34886,
+      "ww_conn" : 30164
+   },
+   "Multi Council WSOs__Tiaki Wai__Planning and Accountability__DIA Assessment Report - Wellington Metro.pdf.txt" : {
+      "assets_pc" : [
+         55431,
+         93654,
+         73874
+      ],
+      "capex_dw" : [
+         691198,
+         738466,
+         984449,
+         2414113
+      ],
+      "capex_sw" : [
+         162619,
+         712726,
+         404857,
+         1280202
+      ],
+      "capex_total" : [
+         1199065,
+         2538394,
+         3119283,
+         6856742
+      ],
+      "capex_ww" : [
+         345248,
+         1087202,
+         1729977,
+         3162427
+      ],
+      "charge_pct_income" : [
+         1.4,
+         3.1,
+         2.15
+      ],
+      "charge_y1" : 2100,
+      "charge_y10" : 5700,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 409,
+      "dc_per_conn" : [
+         null,
+         null,
+         13223
+      ],
+      "debt_pc" : [
+         10251,
+         32551,
+         20747
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 154725,
+      "ffo_debt" : [
+         4.6,
+         9,
+         6.3
+      ],
+      "file" : "Multi Council WSOs__Tiaki Wai__Planning and Accountability__DIA Assessment Report - Wellington Metro.pdf.txt",
+      "financing_comment" : "growth demands, and regulatory compliance. Renewals are planned appropriately and are aligned with projected depreciation. Over time this is expected to address the renewals backlog within 21 years and improve network performance. This profile is a significant increase over the LTP",
+      "high_growth" : "Yes",
+      "investment_comment" : "The investment profile outlines that MW’s capital programme is not limited to asset replacement - it also addresses historic underinvestment,",
+      "netdebt_rev" : [
+         440,
+         492,
+         497
+      ],
+      "network_age" : [
+         42,
+         54,
+         48
+      ],
+      "opex_pc" : [
+         1283,
+         1989,
+         1728
+      ],
+      "pop_growth_pct" : 7.5,
+      "population" : 432000,
+      "price_increase" : [
+         null,
+         13.3,
+         11.83
+      ],
+      "revenue_comment" : "Water Services Delivery Plan pages 66 to 73 Financial measures:",
+      "summary_title" : "Metro",
+      "sw_conn" : 151408,
+      "ww_conn" : 156762
+   },
+   "Multi Council WSOs__TÄheke - Bay Waters__Planning and Accountability__DIA Assessment Report - Tauranga City and Western Bay of Plenty District Council.pdf.txt" : {
+      "assets_pc" : [
+         43975,
+         68024,
+         54923
+      ],
+      "capex_dw" : [
+         271546,
+         164923,
+         334373,
+         770842
+      ],
+      "capex_sw" : [
+         184231,
+         329197,
+         50584,
+         564012
+      ],
+      "capex_total" : [
+         988820,
+         654787,
+         732609,
+         2376216
+      ],
+      "capex_ww" : [
+         533043,
+         160667,
+         347652,
+         1041362
+      ],
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 212,
+      "dc_per_conn" : [
+         null,
+         null,
+         36846
+      ],
+      "debt_pc" : [
+         10351,
+         26328,
+         17178
+      ],
+      "dw_compliance" : "Yes",
+      "ffo_debt" : [
+         11.14,
+         8.76,
+         9.35
+      ],
+      "file" : "Multi Council WSOs__TÄheke - Bay Waters__Planning and Accountability__DIA Assessment Report - Tauranga City and Western Bay of Plenty District Council.pdf.txt",
+      "financing_comment" : "council's water services are stated in both Plans as well as the consolidated borrowings forecast in the consolidated water services statement of financial position for the WSCCO, however the WSCCO borrowing limit is not provided in the Plan.",
+      "high_growth" : "Yes",
+      "investment_comment" : "TCC Water Services Delivery Plan pages 57 - 59 WBOP Water Services Delivery Plan pages 58 - 60 Financial measures:",
+      "network_age" : [
+         25,
+         29,
+         26
+      ],
+      "opex_pc" : [
+         947,
+         1094,
+         1052
+      ],
+      "pop_growth_pct" : 11.3,
+      "population" : 222850,
+      "price_increase" : [
+         7.85,
+         1.82,
+         6.17
+      ],
+      "revenue_comment" : "TCC Water Services Delivery Plan pages 53 - 56 WBOP Water Services Delivery Plan pages 55 - 57 Financial measures:",
+      "summary_title" : "TCC/WBOP - WSCCO",
+      "sw_conn" : 77487,
+      "water_loss_pct" : 16
+   },
+   "Multi Council WSOs__Waikato Waters__Planning and Accountability__DIA Assessment Report - Waikato Water.pdf.txt" : {
+      "assets_pc" : [
+         25713,
+         37227,
+         33686
+      ],
+      "capex_dw" : [
+         72322,
+         162198,
+         271955,
+         506475
+      ],
+      "capex_total" : [
+         221528,
+         417398,
+         449138,
+         1088064
+      ],
+      "capex_ww" : [
+         149206,
+         255200,
+         177183,
+         581589
+      ],
+      "charge_y1" : 177,
+      "charge_y10" : 425,
+      "consent_compliance" : "YES",
+      "consumption_lpd" : 239,
+      "dc_per_conn" : [
+         25713,
+         37227,
+         33686
+      ],
+      "debt_pc" : [
+         7627,
+         14149,
+         12902
+      ],
+      "dw_compliance" : "YES",
+      "ffo_debt" : [
+         2.9,
+         8.6,
+         6.85
+      ],
+      "file" : "Multi Council WSOs__Waikato Waters__Planning and Accountability__DIA Assessment Report - Waikato Water.pdf.txt",
+      "financing_comment" : "The proposed financing arrangements for the WSCCO are in accordance with LGFA covenants. The WSCCO has sufficient debt headroom in each year of the plan. Waitomo DC’s debt related to stormwater activities increases at a higher rate than stormwater revenue over the planning period with debt to revenue at 831% by 2033/34. The whole of council maintains sufficient headroom with a net debt to revenue of approximately 60% in 2033/34. All six councils have sufficient borrowing headroom available to deliver stormwater in-house for the duration of the plan.",
+      "general_comment" : "assets to the WSCCO. The six councils will each retain their stormwater services.",
+      "investment_comment" : "Projected water services investment across all three waters is sufficient to meet LOS, regulatory requirements and provide for growth. We recommend that delivery of compliance projects is monitored. Investment sufficiency has also been met for stormwater for all councils.",
+      "netdebt_rev" : [
+         546,
+         431,
+         477
+      ],
+      "network_age" : [
+         30,
+         35,
+         37
+      ],
+      "opex_pc" : [
+         908,
+         1345,
+         1203
+      ],
+      "pop_growth_pct" : 8.7,
+      "population" : 132121,
+      "price_increase" : [
+         14.3,
+         2.3,
+         5.78
+      ],
+      "revenue_comment" : "Revenue sufficiency is met in 2032/33, in respect to the 8% FFO measure for a WSCCO of this size. This is within the timeframes set by LGFA. Revenue sufficiency is met for all councils to deliver stormwater in house for the duration of the plan.",
+      "summary_title" : "Waikato Waters Done Well -WSCCO",
+      "water_loss_pct" : 21
+   },
+   "Multi Council WSOs__WaitÄ« Waters__Planning and Accountability__DIA Assessment Report - Wairarapa Tararua.pdf.txt" : {
+      "assets_pc" : [
+         28070,
+         41369,
+         35798
+      ],
+      "capex_dw" : [
+         10977,
+         61282,
+         152566,
+         224825
+      ],
+      "capex_sw" : [
+         1222,
+         12519,
+         18698,
+         32439
+      ],
+      "capex_total" : [
+         32750,
+         161452,
+         272354,
+         466556
+      ],
+      "capex_ww" : [
+         20551,
+         87651,
+         101090,
+         209292
+      ],
+      "charge_y1" : 2343,
+      "charge_y10" : 4176,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 418,
+      "dc_per_conn" : [
+         null,
+         3305,
+         3036
+      ],
+      "debt_pc" : [
+         5978,
+         12703,
+         10842
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 23220,
+      "ffo_debt" : [
+         10.4,
+         10,
+         9.2
+      ],
+      "file" : "Multi Council WSOs__WaitÄ« Waters__Planning and Accountability__DIA Assessment Report - Wairarapa Tararua.pdf.txt",
+      "financing_comment" : "for 2034 onward, following significant investment in treatment plants over recent years.",
+      "high_growth" : "No",
+      "investment_comment" : "The MDC investment strategy is focussed on maintenance levels until the Homebush wastewater plant upgrade is completed. This is scheduled",
+      "netdebt_rev" : [
+         323,
+         394,
+         398
+      ],
+      "network_age" : [
+         14,
+         null,
+         80
+      ],
+      "opex_pc" : [
+         930,
+         932,
+         915
+      ],
+      "pop_growth_pct" : 11.8,
+      "population" : 70077,
+      "price_increase" : [
+         null,
+         0.57,
+         7.41
+      ],
+      "revenue_comment" : "CDC Water Services Delivery Plan page 39 TDC Water Services Delivery Plan pages 54 - 55 MDC Water Services Delivery Plan pages 48 - 51 SWDC Water Services Delivery Plan pages 51 - 52 Financial measures:",
+      "summary_title" : "Wairarapa & Tararua CCO",
+      "sw_conn" : 21313,
+      "water_loss_pct" : 37.2,
+      "ww_conn" : 23441
+   },
+   "Multi Council WSOs__Waters Hawkes Bay__Planning and Accountability__DIA Assessment Report - Hawkes Bay grouping.pdf.txt" : {
+      "assets_pc" : [
+         36822,
+         50635,
+         44207
+      ],
+      "borrowings_text" : "863.3m",
+      "capex_dw" : [
+         76558,
+         127312,
+         181430,
+         385300
+      ],
+      "capex_sw" : [
+         46618,
+         155142,
+         96555,
+         298315
+      ],
+      "capex_total" : [
+         253151,
+         380729,
+         616771,
+         1250651
+      ],
+      "capex_ww" : [
+         129975,
+         98275,
+         338786,
+         567036
+      ],
+      "charge_y1" : 1642,
+      "charge_y10" : 3190,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 439,
+      "dc_per_conn" : [
+         36822,
+         50635,
+         44207
+      ],
+      "debt_pc" : [
+         6800,
+         13323,
+         10585
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 53996,
+      "ffo_debt" : [
+         6.5,
+         10.1,
+         9.1
+      ],
+      "file" : "Multi Council WSOs__Waters Hawkes Bay__Planning and Accountability__DIA Assessment Report - Hawkes Bay grouping.pdf.txt",
+      "financing_comment" : "which increases from 53% to 76.3% over the period.",
+      "high_growth" : "No",
+      "investment_comment" : "growth. The asset investment averages 101% over the period and indicates that asset investment is sufficient to maintain the network. Investment in renewals and LOS over the 10-year period results in an increase in average asset life as measured by the asset consumption ratio,",
+      "los_pct" : 78,
+      "netdebt_rev" : [
+         476,
+         498,
+         489
+      ],
+      "network_age" : [
+         43,
+         40,
+         54
+      ],
+      "opex_pc" : [
+         653,
+         841,
+         831
+      ],
+      "pop_growth_pct" : 10.9,
+      "price_increase" : [
+         null,
+         7.3,
+         7.02
+      ],
+      "revenue_comment" : "Water Services Delivery Plan pages 83 - 86 Financial measures:",
+      "summary_title" : "Hawke's Bay",
+      "sw_conn" : 51523,
+      "water_loss_pct" : null,
+      "ww_conn" : 51427
+   },
+   "Single Council WSOs__Alpine Water__Planning and Accountability__DIA Assessment Report - Queenstown Lakes District Council.pdf.txt" : {
+      "assets_pc" : [
+         61270,
+         88139,
+         75384
+      ],
+      "capex_dw" : [
+         240570,
+         268290,
+         32780,
+         541640
+      ],
+      "capex_sw" : [
+         116780,
+         63710,
+         15120,
+         195610
+      ],
+      "capex_total" : [
+         715710,
+         617790,
+         137380,
+         1470880
+      ],
+      "capex_ww" : [
+         358360,
+         285790,
+         89480,
+         733630
+      ],
+      "charge_pct_income" : [
+         1.1,
+         2.3,
+         1.89
+      ],
+      "charge_y1" : 1554,
+      "charge_y10" : 4839,
+      "consent_compliance" : "YES",
+      "consumption_lpd" : 370,
+      "dc_per_conn" : [
+         40076,
+         30972,
+         31824
+      ],
+      "debt_pc" : [
+         10936,
+         28860,
+         21188
+      ],
+      "dw_compliance" : "YES",
+      "dw_conn" : 21888,
+      "ffo_debt" : [
+         7.3,
+         9.1,
+         10
+      ],
+      "file" : "Single Council WSOs__Alpine Water__Planning and Accountability__DIA Assessment Report - Queenstown Lakes District Council.pdf.txt",
+      "financing_comment" : "The Plan confirms sufficient funding and financing can be secured to deliver financially sustainable water services from 2027/28 and is supported by a bespoke LGFA covenant. There is three years of data showing net debt to operating revenue between 279% and 247% for the whole of council compared to the 280% LGFA funding limit leaving them with no headroom. Projected water services borrowings from 2027/28 to 2033/34 meet LGFA requirements and are outlined in the Plan. Borrowings for water services over ten years is $967m and the WSCCO meets the 9% FFO requirement but will be operating at the limit of their funding.",
+      "general_comment" : "The Plan demonstrates",
+      "high_growth" : "Yes",
+      "investment_comment" : "Water Services Delivery Plan pages 65 - 69 Financial measures:",
+      "los_pct" : 27.2,
+      "netdebt_rev" : [
+         647,
+         589,
+         570
+      ],
+      "network_age" : [
+         19,
+         21,
+         16
+      ],
+      "opex_pc" : [
+         812,
+         1313,
+         1153
+      ],
+      "population" : 52900,
+      "price_increase" : [
+         17.5,
+         1.4,
+         14.26
+      ],
+      "revenue_comment" : "The average projected charges increase from $1,554 to $4,839, with increases in the first 4 years between 17.2% and 36.1% reducing to 1.4% in year 10. This represents a 211% increase over the 10 years. There is a projected operating cash surplus for water services every year of the Plan and operating surpluses improve from losses of $25m in early years, to a surplus of $14m in year 10 due to funding depreciation.",
+      "summary_title" : "Queenstown Lakes DistrictCouncil-WSCCO",
+      "sw_conn" : 21870,
+      "ww_conn" : 21372
+   },
+   "Single Council WSOs__Marlborough Waters__Planning and Accountability__DIA Assessment Report - Marlborough District Council.pdf.txt" : {
+      "assets_pc" : [
+         52992,
+         64409,
+         59918
+      ],
+      "borrowings_text" : "259m",
+      "capex_dw" : [
+         51861,
+         79147,
+         34107,
+         165115
+      ],
+      "capex_sw" : [
+         19505,
+         3452,
+         9670,
+         32627
+      ],
+      "capex_total" : [
+         122989,
+         206393,
+         84381,
+         413763
+      ],
+      "capex_ww" : [
+         51623,
+         123794,
+         40604,
+         216021
+      ],
+      "charge_y1" : 2379,
+      "charge_y10" : 3734,
+      "consent_compliance" : "YES",
+      "consumption_lpd" : 281,
+      "dc_per_conn" : [
+         null,
+         null,
+         24187
+      ],
+      "debt_pc" : [
+         7920,
+         16362,
+         13672
+      ],
+      "dw_compliance" : "YES",
+      "ffo_debt" : [
+         15.2,
+         10,
+         11.3
+      ],
+      "file" : "Single Council WSOs__Marlborough Waters__Planning and Accountability__DIA Assessment Report - Marlborough District Council.pdf.txt",
+      "financing_comment" : "year period of the Plan. The projected council borrowings are within MDC’s and LGFA limits of 280% net debt to revenue borrowing, and projected water services borrowings are within the internal 500% borrowing limit.",
+      "general_comment" : "The Plan demonstrates",
+      "investment_comment" : "Water Services Delivery Plan pages 65 - 69 Financial measures:",
+      "los_pct" : 45,
+      "network_age" : [
+         30,
+         35,
+         32
+      ],
+      "opex_pc" : [
+         832,
+         1053,
+         988
+      ],
+      "pop_growth_pct" : 11.5,
+      "population" : 36481,
+      "price_increase" : [
+         null,
+         2.1,
+         7.74
+      ],
+      "revenue_comment" : "Water Services Delivery Plan pages 62 - 64 Financial measures:",
+      "summary_title" : "Marlborough WSCCO",
+      "sw_conn" : 9798,
+      "water_loss_pct" : 34,
+      "ww_conn" : 14503
+   },
+   "Single Council WSOs__Selwyn Water__Planning and Accountability__DIA Assessment Report - Selwyn District Council.pdf.txt" : {
+      "file" : "Single Council WSOs__Selwyn Water__Planning and Accountability__DIA Assessment Report - Selwyn District Council.pdf.txt",
+      "investment_comment" : "Investment is consistent with the council’s Infrastructure Strategy and master plans developed to service for growth. Requirement for investment sufficiency is met. IN CONFIDENCE Page 4 of 19 Section Commentary",
+      "revenue_comment" : "Initial deficits are noted, primarily due to one off establishment costs of the WSCCO. However, operating surplus from 2027/28 onwards indicates revenue sufficiency is achieved. Requirement for revenue sufficiency is met."
+   },
+   "Single Council WSOs__Wai Hononga__Planning and Accountability__DIA Assessment Report - New Plymouth District Council.pdf.txt" : {
+      "assets_pc" : [
+         23028,
+         31166,
+         27525
+      ],
+      "capex_dw" : [
+         37048,
+         53002,
+         90105,
+         180155
+      ],
+      "capex_total" : [
+         93559,
+         151989,
+         228443,
+         473991
+      ],
+      "capex_ww" : [
+         56511,
+         98987,
+         138338,
+         293836
+      ],
+      "charge_y1" : 1293,
+      "charge_y10" : 2663,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 285,
+      "dc_per_conn" : [
+         23028,
+         31166,
+         27525
+      ],
+      "debt_pc" : [
+         5502,
+         7993,
+         7226
+      ],
+      "dw_compliance" : "Yes",
+      "dw_conn" : 32253,
+      "ffo_debt" : [
+         11.5,
+         25.7,
+         15.95
+      ],
+      "file" : "Single Council WSOs__Wai Hononga__Planning and Accountability__DIA Assessment Report - New Plymouth District Council.pdf.txt",
+      "financing_comment" : "The Plans confirm sufficient funding and financing can be secured to deliver water services. Projected whole of Council borrowing is well within its 280% net debt to revenue borrowing limit due to NPDC’s Perpetual Investment Fund. The WSCCO is within its borrowing limits, with projected borrowings of $169m over 10 years and sufficient headroom throughout the Plan. The FFO to debt percentage forecast throughout the plan is sufficiently above the 9% covenant level set by LGFA.",
+      "high_growth" : "Yes",
+      "investment_comment" : "The Plans demonstrate investment is sufficient to meet requirements of LOS, renewals and enable growth. NPDC intends to increase renewals expenditure to reduce backlog over time and there is no mention of a smoothing renewals plan. The asset investment ratio over the 10-year period is positive and unchanged from the infrastructure strategy, LTP and AMPs. The asset consumption ratio is consistent across the 10-year period indicating that the average age of assets remains constant.",
+      "netdebt_rev" : [
+         303,
+         206,
+         280
+      ],
+      "network_age" : [
+         35,
+         45,
+         null
+      ],
+      "opex_pc" : [
+         774,
+         977,
+         950
+      ],
+      "pop_growth_pct" : 8.3,
+      "population" : 89000,
+      "price_increase" : [
+         11,
+         4,
+         9.2
+      ],
+      "revenue_comment" : "with revenue able to cover costs and allow future investment. Revenue exceeds expenses in all years of the WSCCO gradually rising from 2025/26 onwards. There is a positive operating cash forecast every year of the 10-year Plan and the WSCCO has sufficient operating surplus from 2027/28 onwards, reaching 19.7% by 2033/34.",
+      "summary_title" : "New",
+      "sw_conn" : null,
+      "water_loss_pct" : 16
+   },
+   "Single Council WSOs__Wairoa Water Limited__Planning and Accountability__DIA Assessment Report - Wairoa District Council.pdf.txt" : {
+      "assets_pc" : [
+         27780,
+         55986,
+         42080
+      ],
+      "borrowings_text" : "47m",
+      "capex_dw" : [
+         null,
+         312,
+         19257,
+         19569
+      ],
+      "capex_sw" : [
+         null,
+         12392,
+         1287,
+         13679
+      ],
+      "capex_total" : [
+         9798,
+         22915,
+         43801,
+         76514
+      ],
+      "capex_ww" : [
+         9798,
+         10211,
+         23257,
+         43266
+      ],
+      "charge_pct_income" : [
+         4.1,
+         5.8,
+         5
+      ],
+      "charge_y1" : 2753,
+      "charge_y10" : 5052,
+      "consent_compliance" : "Yes",
+      "consumption_lpd" : 432,
+      "dc_per_conn" : [
+         27780,
+         55986,
+         42080
+      ],
+      "debt_pc" : [
+         3666,
+         17328,
+         11419
+      ],
+      "dw_compliance" : "Partial",
+      "dw_conn" : 2244,
+      "ffo_debt" : [
+         41.8,
+         12.2,
+         15.4
+      ],
+      "file" : "Single Council WSOs__Wairoa Water Limited__Planning and Accountability__DIA Assessment Report - Wairoa District Council.pdf.txt",
+      "financing_comment" : "WSCCO projected borrowings for water services are $47m over the 10 years. Borrowing headroom for water services ranges between $21m and",
+      "high_growth" : "No",
+      "investment_comment" : "Total investment across the Plan is $76.5m; of which renewals is $43.8m. The average remaining asset life is increasing due to investment in renewals, LOS and growth. The capital programme addresses two non-compliances for water supplies and meets the investment sufficiency test. We note that the investment included in the Plan is consistent with WDC’s 2024 LTP and Infrastructure Strategy. Page 4 of 30 Section Commentary",
+      "network_age" : [
+         70,
+         65,
+         60
+      ],
+      "opex_pc" : [
+         1694,
+         2115,
+         1892
+      ],
+      "pop_growth_pct" : 14.3,
+      "price_increase" : [
+         39.5,
+         3.5,
+         10.2
+      ],
+      "revenue_comment" : "Water Services Delivery Plan pages 43 - 45 Financial measures:",
+      "summary_title" : "WairoaDistrictCouncil -WSCCO",
+      "sw_conn" : 1660,
+      "water_loss_pct" : 10.3,
+      "ww_conn" : 2180
+   }
+}
