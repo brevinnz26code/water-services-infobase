@@ -3,6 +3,8 @@
   "use strict";
   const DATA = window.INFOBASE;
   const CFG = window.INFOBASE_CONFIG || {};
+  // when opened from disk, prefer the local folder; when hosted, use docsBase
+  const DOCS_BASE = (location.protocol === "file:" && CFG.localDocsBase) || CFG.docsBase || null;
   const main = document.getElementById("main");
   const tip = document.getElementById("tooltip");
 
@@ -624,7 +626,7 @@
     const sorted = items.slice().sort((a, b) => (b.date || "").localeCompare(a.date || "") || a.title.localeCompare(b.title));
     return `<ul class="dlist">${sorted.map((d, i) => {
       const p = byId[d.provider];
-      const fileLink = CFG.docsBase ? `<a class="btn" href="${esc(CFG.docsBase + d.path.split("/").map(encodeURIComponent).join("/"))}" target="_blank" rel="noopener">Open file</a>` : "";
+      const fileLink = DOCS_BASE ? `<a class="btn" href="${esc(DOCS_BASE + d.path.split("/").map(encodeURIComponent).join("/"))}" target="_blank" rel="noopener">Open file</a>` : "";
       return `<li ${i >= limit ? "hidden" : ""}>
         <div>
           <div class="dtitle">${esc(d.title)}</div>

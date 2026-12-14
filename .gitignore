@@ -1,3 +1,4 @@
 documents/
 Test
 *.tmp
+assets/config.local.js
